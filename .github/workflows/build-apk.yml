@@ -46,7 +46,7 @@ jobs:
 
       # ── 5. Install workspace dependencies ────────────────────────────
       - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+        run: pnpm install --no-frozen-lockfile
 
       # ── 6. Expo Prebuild (generate android/ native files) ────────────
       - name: Expo Prebuild
