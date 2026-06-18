@@ -75,7 +75,8 @@ jobs:
         working-directory: artifacts/code-editor/android
         run: ./gradlew assembleRelease --no-daemon --stacktrace
         env:
-          GRADLE_OPTS: "-Dorg.gradle.daemon=false -Dorg.gradle.jvmargs=-Xmx3g"
+          GRADLE_OPTS: "-Dorg.gradle.daemon=false -Dorg.gradle.jvmargs=-Xmx2g"
+
 
       # ── 10. Sign APK with debug keystore (no secrets needed) ─────────
       - name: Sign APK
